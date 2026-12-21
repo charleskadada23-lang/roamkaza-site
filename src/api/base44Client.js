@@ -7,6 +7,6 @@ export const base44 = createClient({
   appId,
   token,
   functionsVersion,
-  serverUrl: 'https://base44.com',
-  appBaseUrl:'https://base44.com'
+  serverUrl: 'https://base44.app',
+  appBaseUrl:'https://base44.app'
 });
