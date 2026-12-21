@@ -1,8 +1,8 @@
 {
   "rewrites": [
     {
-      "source": "/api/:path*",
-      "destination": "https://base44.com/api/:path*",
+      "source": "/api/(.*)",
+      "destination": "https://base44.com/api/$1"
     },
     {
       "source": "/(.*)",
