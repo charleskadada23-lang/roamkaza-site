@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 60 15% 97.6%;
+    --foreground: 184 51% 12%;
+    --card: 60 12% 98.5%;
+    --card-foreground: 184 51% 12%;
+    --popover: 60 12% 98.5%;
+    --popover-foreground: 184 51% 12%;
+    --primary: 22 57% 42%;
+    --primary-foreground: 60 15% 97.6%;
+    --secondary: 184 30% 90%;
+    --secondary-foreground: 184 51% 14%;
+    --muted: 60 10% 93%;
+    --muted-foreground: 184 12% 38%;
+    --accent: 40 77% 50%;
+    --accent-foreground: 184 51% 10%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 60 15% 97.6%;
+    --border: 30 18% 86%;
+    --input: 30 18% 86%;
+    --ring: 22 57% 42%;
+    --radius: 0.25rem;
+    --font-heading: 'Instrument Serif', ui-serif, Georgia, serif;
+    --font-body: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Instrument Serif', ui-serif, Georgia, serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    font-size: 1.125rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .horizon-rule {
+    @apply h-px w-full bg-border;
+  }
+  .grain-overlay {
+    position: relative;
+  }
+  .grain-overlay::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
+    opacity: 0.12;
+    pointer-events: none;
+    transition: opacity 0.6s ease;
+    mix-blend-mode: overlay;
+  }
+  .grain-overlay:hover::after {
+    opacity: 0;
+  }
+  .topo-bg {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cg fill='none' stroke='%230F2C2E' stroke-width='0.6' opacity='0.05'%3E%3Cpath d='M0 120 Q150 60 300 120 T600 120'/%3E%3Cpath d='M0 200 Q150 140 300 200 T600 200'/%3E%3Cpath d='M0 280 Q150 220 300 280 T600 280'/%3E%3Cpath d='M0 360 Q150 300 300 360 T600 360'/%3E%3Cpath d='M0 440 Q150 380 300 440 T600 440'/%3E%3Cpath d='M0 520 Q150 460 300 520 T600 520'/%3E%3C/svg%3E");
+    background-size: cover;
+  }
+  .clip-edge {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 0 0, 4% 8%, 8% 0);
+  }
+  .rk-input {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid hsl(30 18% 80%);
+    padding: 0.6rem 0.1rem;
+    font-size: 1rem;
+    color: hsl(184 51% 12%);
+    transition: border-color 0.2s ease;
+    outline: none;
+  }
+  .rk-input:focus {
+    border-color: hsl(22 57% 42%);
+  }
+  .rk-input::placeholder {
+    color: hsl(184 8% 55%);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
