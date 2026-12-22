@@ -35,7 +35,7 @@ export default function Navbar() {
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 flex items-center justify-between h-20">
           <Link to="/" className="flex items-center gap-3 group">
             <div className="bg-white rounded-sm shadow-sm px-2.5 py-1.5">
-              <img src={LOGO_URL} alt="Roamkaza Travel" className="h-10 md:h-12 w-auto" />
+              <img src="/logo.jpg" alt="Roamkaza Travel" className="h-10 md:h-12 w-auto" />
             </div>
             <span className={`font-heading text-2xl md:text-3xl tracking-tight transition-colors ${scrolled ? 'text-[#0F2C2E]' : 'text-[#FAF9F6]'}`}>
               Roamkaza
