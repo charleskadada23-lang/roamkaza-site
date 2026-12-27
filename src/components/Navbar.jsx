@@ -38,7 +38,7 @@ export default function Navbar() {
               <img src="/logo.jpg" alt="Roamkaza Travel" className="h-10 w-10 md:h-12 md:w-12 rounded-full object-cover" />
             
             <span className={`font-heading text-2xl md:text-3xl tracking-tight transition-colors ${scrolled ? 'text-[#0F2C2E]' : 'text-white'}`}>
-              Roamkaza
+              Roamkaza Travel
             </span>
           </Link>
 
