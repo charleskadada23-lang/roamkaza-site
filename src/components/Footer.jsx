@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, MessageCircle, Instagram, Globe, External link} from 'lucide-react';
+import { MapPin, Phone, Mail, MessageCircle, Instagram, Globe, ExternalLink} from 'lucide-react';
 import { COMPANY, NATIONS, NAV_LINKS } from '@/lib/siteData';
 
 export default function Footer() {
