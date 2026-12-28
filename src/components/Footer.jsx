@@ -68,7 +68,7 @@ export default function Footer() {
                   @{COMPANY.instagram}
                 </a>
               </li
-                <li className="flex items-start gap-3">
+              <li className="flex items-start gap-3">
   <ExternalLink size={18} className="mt-1 shrink-0 text-[#E6B34B]" />
   <a href={COMPANY.tripadvisor} target="_blank" rel="noopener noreferrer" className="hover:text-[#E6B34B] transition-colors">
     Tripadvisor
