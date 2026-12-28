@@ -8,7 +8,7 @@ export const COMPANY = {
   phone2: '+263716064626',
   phoneDisplay2: '+263 716 064 626',
   whatsapp2: '263716064626',
-  instagram: 'roamkazatravel',
+  instagram: 'roam_kaza_travel',
   website: 'roamkazatravel.com',
   address: '4924 Chinotimba Township, Victoria Falls, Zimbabwe',
   founders: [
