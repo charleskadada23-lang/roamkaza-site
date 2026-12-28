@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, MessageCircle, Instagram, Globe } from 'lucide-react';
+import { MapPin, Phone, Mail, MessageCircle, Instagram, Globe, External link} from 'lucide-react';
 import { COMPANY, NATIONS, NAV_LINKS } from '@/lib/siteData';
 
 export default function Footer() {
@@ -67,9 +67,14 @@ export default function Footer() {
                 <a href={`https://instagram.com/${COMPANY.instagram}`} target="_blank" rel="noopener noreferrer" className="hover:text-[#E6B34B] transition-colors">
                   @{COMPANY.instagram}
                 </a>
-              </li>
-              <li className="flex items-start gap-3">
-                <Globe size={18} className="mt-1 shrink-0 text-[#E6B34B]" />
+              </li
+                <li className="flex items-start gap-3">
+  <ExternalLink size={18} className="mt-1 shrink-0 text-[#E6B34B]" />
+  <a href={COMPANY.tripadvisor} target="_blank" rel="noopener noreferrer" className="hover:text-[#E6B34B] transition-colors">
+    Tripadvisor
+  </a>
+</li>
+            <li className="flex items-start gap-3">              <Globe size={18} className="mt-1 shrink-0 text-[#E6B34B]" />
                 <a href={`https://${COMPANY.website}`} target="_blank" rel="noopener noreferrer" className="hover:text-[#E6B34B] transition-colors">
                   {COMPANY.website}
                 </a>
