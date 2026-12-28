@@ -9,6 +9,7 @@ export const COMPANY = {
   phoneDisplay2: '+263 716 064 626',
   whatsapp2: '263716064626',
   instagram: 'roam_kaza_travel',
+  tripadvisor: 'https://www.tripadvisor.com/Attraction_Review-g293761-d34712914-Reviews-Roamkaza_travel-Victoria_Falls_Matabeleland_North_Province.html',
   website: 'roamkazatravel.com',
   address: '4924 Chinotimba Township, Victoria Falls, Zimbabwe',
   founders: [
