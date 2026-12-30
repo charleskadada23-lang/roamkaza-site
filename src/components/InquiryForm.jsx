@@ -26,9 +26,22 @@ export default function InquiryForm({ activityName = '', compact = false }) {
     }
     setStatus('loading');
     try {
-      const res = await base44.functions.invoke('sendInquiry', form);
-      if (res?.data?.error) throw new Error(res.data.error);
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          access_key: '6ca425dd-975c-4502-a83a-54257f61373c',
+          subject: 'New Roamkaza Travel Inquiry',
+          ...form,
+        }),
+      });
+      const data = await res.json();
+      if (!data.success) throw new Error(data.message || 'Submission failed');
       setStatus('success');
+   
     } catch (err) {
       setError(err.message || 'Something went wrong. Please try again or WhatsApp us.');
       setStatus('idle');
